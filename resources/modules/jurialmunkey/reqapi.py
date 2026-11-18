@@ -7,7 +7,7 @@ from jurialmunkey.tmdate import get_timestamp, set_timestamp
 from jurialmunkey.plugin import KodiPlugin
 from jurialmunkey.bcache import BasicCache
 
-KODIPLUGIN = KodiPlugin('script.module.jurialmunkey')
+KODIPLUGIN = KodiPlugin('script.module.duskmate.common')
 get_localized = KODIPLUGIN.get_localized
 
 CACHE_SHORT, CACHE_MEDIUM, CACHE_LONG, CACHE_EXTENDED = 1, 7, 14, 90
@@ -146,7 +146,7 @@ class RequestAPI(object):
     @staticmethod
     def kodi_log(msg, level=0):
         from jurialmunkey.logger import Logger
-        Logger('[script.module.jurialmunkey]\n').kodi_log(msg, level)
+        Logger('[script.module.duskmate.common]\n').kodi_log(msg, level)
 
     def do_error_notification(self, log_msg, note_head, note_body, notification=True):
         self.kodi_log(log_msg, 1)

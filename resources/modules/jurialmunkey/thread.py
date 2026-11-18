@@ -68,7 +68,7 @@ class ParallelThread():
     @staticmethod
     def kodi_log(msg, level=0):
         from jurialmunkey.logger import Logger
-        Logger('[script.module.jurialmunkey]\n').kodi_log(msg, level)
+        Logger('[script.module.duskmate.common]\n').kodi_log(msg, level)
 
     def __enter__(self):
         return self

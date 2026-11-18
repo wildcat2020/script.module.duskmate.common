@@ -17,7 +17,7 @@ class BasicCache():
         from xbmc import getLocalizedString
         from jurialmunkey.logger import Logger
         Logger(
-            log_name='[script.module.jurialmunkey]\n',
+            log_name='[script.module.duskmate.common]\n',
             notification_head=f'Module {getLocalizedString(257)}',
             notification_text=getLocalizedString(2104)).kodi_traceback(exc, log_msg)
 

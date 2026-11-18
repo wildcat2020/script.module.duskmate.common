@@ -17,11 +17,11 @@ def get_jsonrpc(method=None, params=None, query_id=1):
         response = loads(jrpc)
     except Exception as exc:
         from jurialmunkey.logger import Logger
-        Logger(log_name='[script.module.jurialmunkey]').kodi_log(f'JSONRPC Error:\n{exc}', 1)
+        Logger(log_name='[script.module.duskmate.common]').kodi_log(f'JSONRPC Error:\n{exc}', 1)
         response = {}
     if 'error' in response:
         from jurialmunkey.logger import Logger
-        Logger(log_name='[script.module.jurialmunkey]').kodi_log(f'JSONRPC Error:\n{query}\n{response}', 1)
+        Logger(log_name='[script.module.duskmate.common]').kodi_log(f'JSONRPC Error:\n{query}\n{response}', 1)
     return response
 
 

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="script.module.duskmate.common" name="Duskmate Common" provider-name="Duskmate / jurialmunkey" version="0.2.39.1">
+<addon id="script.module.duskmate.common" name="Duskmate Common" provider-name="Duskmate / jurialmunkey" version="0.2.39.2">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="script.module.requests" version="2.9.1"/>
-    <import addon="script.module.duskmate.infotagger" version="0.1.0.1" />
+    <import addon="script.module.duskmate.infotagger" version="0.1.0.2" />
   </requires>
   <extension point="xbmc.python.module" library="resources/modules" />
   <extension point="xbmc.addon.metadata">

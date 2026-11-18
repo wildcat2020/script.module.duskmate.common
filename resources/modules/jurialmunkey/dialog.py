@@ -19,7 +19,7 @@ class ProgressDialog(object):
     @staticmethod
     def kodi_log(msg, level=0):
         from jurialmunkey.logger import Logger
-        Logger('[script.module.jurialmunkey]\n').kodi_log(msg, level)
+        Logger('[script.module.duskmate.common]\n').kodi_log(msg, level)
 
     def _create(self, title='', message='', total=100):
         self._pd = xbmcgui.DialogProgressBG() if self.background else xbmcgui.DialogProgress()

@@ -26,7 +26,7 @@ class _MutexLock():
             return self._kodi_log
         except AttributeError:
             from jurialmunkey.logger import Logger
-            self._kodi_log = Logger('[script.module.jurialmunkey]\n')
+            self._kodi_log = Logger('[script.module.duskmate.common]\n')
             return self._kodi_log
 
     @property

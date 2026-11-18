@@ -5,7 +5,7 @@
 import xbmc
 import xbmcvfs
 
-ADDONDATA = 'special://profile/addon_data/script.module.jurialmunkey/'
+ADDONDATA = 'special://profile/addon_data/script.module.duskmate.common/'
 ALPHANUM_CHARS = "-_.() abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
 INVALID_FILECHARS = "\\/\"\'<>:|?*"
 

@@ -84,7 +84,7 @@ class SimpleCache(object):
     @staticmethod
     def kodi_log(msg, level=0):
         from jurialmunkey.logger import Logger
-        Logger('[script.module.jurialmunkey]\n').kodi_log(msg, level)
+        Logger('[script.module.duskmate.common]\n').kodi_log(msg, level)
 
     def close(self):
         '''tell any tasks to stop immediately (as we can be called multithreaded) and cleanup objects'''
